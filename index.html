@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI-Enhanced WCAG Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <h1>WCAG-Guaranteed Color Palette Generator</h1>
+    <p>Upload an image to automatically extract the dominant color and generate accessible variants. Click any color swatch to copy its HSL code!</p>
+    
+    <input type="file" id="image-upload" accept="image/*">
+    
+    <img id="image-preview" src="" alt="Image Preview">
+    <canvas id="color-canvas" style="display: none;"></canvas> 
+    
+    <div id="palette-container">
+        <div id="seed-color" class="color-swatch" style="color: white;">Base Color (50% Lightness)</div>
+        <div id="dark-text-color" class="color-swatch">AA Dark Text</div>
+        <div id="light-text-color" class="color-swatch" style="color: white;">AA Light Text</div>
+        <div id="accent-color" class="color-swatch">AA Accent Color</div> 
+    </div>
+    
+    <hr style="margin-top: 40px; border: 0; border-top: 1px solid #ccc;">
+    <h2>Generated Tonal Ramp (7 Shades)</h2>
+    <p>A full range of shades based on your color for backgrounds, borders, and hover states.</p>
+    
+    <div id="tonal-ramp-container">
+        </div>
+    
+    <aside id="affiliate-banner">
+        <p>Need a beautiful image to start your project? Get unlimited access to professional stock photos and design assets.</p>
+        <a href="https://example.com/your-affiliate-link" target="_blank" rel="noopener noreferrer">Explore Premium Design Assets Now</a>
+        <p style="font-size: 10px; margin-top: 5px;">(This is an affiliate link and helps support this free tool.)</p>
+    </aside>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

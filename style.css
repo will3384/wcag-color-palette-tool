@@ -1,0 +1,233 @@
+/* --- Styles provided in previous steps --- */
+/* Basic Reset and Setup */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6; /* Light background for the page */
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #007bff; /* A nice blue color for the title */
+    margin-bottom: 30px;
+}
+
+/* Main Container Styling */
+#color-palette-tool {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* File Input and Controls */
+#file-input-container {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+input[type="file"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Image Preview */
+#image-preview-container {
+    text-align: center;
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 2px dashed #ddd;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
+
+#image-preview {
+    max-width: 100%;
+    max-height: 300px;
+    display: none; /* Hidden until an image is loaded */
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Color Output Area */
+#palette-output {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.color-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-left: 5px solid; /* Placeholder for the color swatch */
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.color-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.color-swatch-display {
+    width: 100%;
+    height: 60px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.color-info p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.color-info strong {
+    font-weight: 600;
+    color: #555;
+}
+
+/* WCAG Status Styling */
+.wcag-status {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8em;
+    margin-top: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+.wcag-pass {
+    background-color: #28a745; /* Green for pass */
+}
+
+.wcag-fail {
+    background-color: #dc3545; /* Red for fail */
+}
+
+
+/* --- Styles from your HTML <style> block (Combined for correctness) --- */
+/* Overrides and Additions */
+body {
+    /* Using a lighter font for a modern look */
+    font-family: sans-serif; 
+    padding: 30px;
+    background-color: #f8f8f8; /* Slightly different background */
+    color: #333;
+}
+
+h1 {
+    color: #222; /* Blacker color for the title */
+    text-align: left; /* Adjusting title alignment */
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+#image-upload {
+    margin-bottom: 20px;
+}
+
+#image-preview {
+    max-width: 100%;
+    height: auto;
+    max-height: 200px;
+    display: none; /* Hidden until an image is uploaded */
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+#palette-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.color-swatch {
+    width: 200px;
+    height: 120px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.4;
+    transition: background-color 0.3s;
+    cursor: pointer; /* Indicate it's clickable */
+    position: relative;
+}
+
+/* Style for the smaller swatches in the tonal ramp */
+#tonal-ramp-container {
+    display: flex; 
+    gap: 5px; 
+    margin-top: 20px;
+    flex-wrap: wrap; 
+}
+
+#tonal-ramp-container .color-swatch {
+    width: 100px; 
+    height: 60px;
+    padding: 5px;
+    font-size: 12px;
+    justify-content: space-around;
+}
+
+/* Style for the confirmation message */
+.copy-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+    pointer-events: none; /* Allows clicks to pass through */
+}
+
+.copy-message.show {
+    opacity: 1;
+}
+
+/* Affiliate Banner Styling */
+#affiliate-banner {
+    margin-top: 60px;
+    padding: 20px;
+    border: 2px solid #5a5a5a;
+    border-radius: 8px;
+    background-color: #e8e8e8;
+    text-align: center;
+}
+
+#affiliate-banner a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #5a5a5a;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
